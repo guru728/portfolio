@@ -1,0 +1,123 @@
+:root {
+  --primary-color: #1e3a8a;
+  --secondary-color: #facc15;
+  --text-color: #333;
+  --bg-color: #f9f9f9;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: var(--text-color);
+  background: var(--bg-color);
+  line-height: 1.6;
+  margin: 0;
+}
+
+header {
+  background: var(--primary-color);
+  padding: 1rem;
+}
+
+header ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+header a {
+  color: white;
+  margin: 0 1rem;
+  text-decoration: none;
+}
+
+#hero {
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.btn {
+  background: var(--secondary-color);
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  color: black;
+  border-radius: 5px;
+}
+
+#projects .project-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.project-card {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.project-card img {
+  max-width: 100%;
+  border-radius: 5px;
+}
+
+@media (min-width: 768px) {
+  #projects .project-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  #projects .project-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+/* Global background with gradient */
+body {
+  font-family: Arial, sans-serif;
+  color: var(--text-color);
+  margin: 0;
+  line-height: 1.6;
+  background: linear-gradient(135deg, #e0f7fa, #ffffff); /* soft aqua gradient */
+}
+
+/* Hero section with bold background */
+#hero {
+  text-align: center;
+  padding: 4rem 1rem;
+  background: linear-gradient(120deg, #1e3a8a, #2563eb); /* deep blue gradient */
+  color: white;
+}
+
+/* About section with light background */
+#about {
+  background: #f9f9f9;
+  padding: 3rem 1rem;
+}
+
+/* Projects section with subtle pattern */
+#projects {
+  background: repeating-linear-gradient(
+    45deg,
+    #f0f4f8,
+    #f0f4f8 10px,
+    #e2e8f0 10px,
+    #e2e8f0 20px
+  );
+  padding: 3rem 1rem;
+}
+
+/* Contact section with gradient */
+#contact {
+  background: linear-gradient(180deg, #ffffff, #f1f5f9);
+  padding: 3rem 1rem;
+}
+
+/* Footer with dark background */
+footer {
+  background: #1e293b;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
